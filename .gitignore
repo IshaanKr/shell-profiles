@@ -1,0 +1,13 @@
+# 1. Ignore absolutely everything
+*
+
+# 2. But do NOT ignore the .gitignore file itself
+!.gitignore
+
+# 3. Allow-list your specific folders or files
+#!app/
+!.zshrc
+
+# 4. If you allowed a folder, you might still want to ignore 
+# specific things inside it (like the build folder)
+# app/build/
